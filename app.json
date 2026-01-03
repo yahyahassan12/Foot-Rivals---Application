@@ -1,10 +1,37 @@
 {
   "expo": {
+    "name": "foot",
+    "slug": "foot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.foot.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.foot.app"
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
     "scheme": "acme",
     "plugins": [
-      "expo-router"
-    ],
-    "name": "foot",
-    "slug": "foot"
+      "expo-router",
+      "expo-font"
+    ]
   }
 }
